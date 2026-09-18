@@ -1,0 +1,18 @@
+f4.png|F-4 Phantom II|F-5 Tiger II|F-14 Tomcat|F-16 Fighting Falcon|1
+f5.png|F-5 Tiger II|F-4 Phantom II|MiG-29 Fulcrum|F-16 Fighting Falcon|1
+f14.png|F-14 Tomcat|F-15EX Eagle II|F-4 Phantom II|F-22 Raptor|1
+f15ex.png|F-15EX Eagle II|F-16 Fighting Falcon|F-22 Raptor|Eurofighter Typhoon|1
+f16.png|F-16 Fighting Falcon|F-15EX Eagle II|F-18 Hornet|Gripen|1
+f18.png|F-18 Hornet|F-16 Fighting Falcon|Rafale|Eurofighter Typhoon|1
+f22.png|F-22 Raptor|F-15EX Eagle II|Su-27 Flanker|MiG-29 Fulcrum|1
+f111.png|F-111 Aardvark|B-1B Lancer|F-14 Tomcat|Su-25 Frogfoot|1
+f86.png|F-86 Sabre|MiG-15|F-5 Tiger II|F-4 Phantom II|1
+rafale.png|Rafale|Eurofighter Typhoon|Gripen|Mirage 2000|1
+mirage.png|Mirage 2000|Rafale|Gripen|Eurofighter Typhoon|1
+eurofighter.png|Eurofighter Typhoon|Rafale|Gripen|F-15EX Eagle II|1
+gripen.png|Gripen|Eurofighter Typhoon|Rafale|F-16 Fighting Falcon|1
+su27.png|Su-27 Flanker|Su-30SM|MiG-29 Fulcrum|Su-25 Frogfoot|1
+su30sm.png|Su-30SM|Su-27 Flanker|MiG-29 Fulcrum|Su-25 Frogfoot|1
+mig29.png|MiG-29 Fulcrum|Su-27 Flanker|F-16 Fighting Falcon|Gripen|1
+mig25.png|MiG-25 Foxbat|MiG-29 Fulcrum|Su-27 Flanker|F-111 Aardvark|1
+su25.png|Su-25 Frogfoot|Su-27 Flanker|MiG-29 Fulcrum|F-5 Tiger II|1

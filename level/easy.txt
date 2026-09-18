@@ -1,0 +1,13 @@
+a220.png|Airbus A220|Airbus A320|Boeing 737|Airbus A330|1
+a320.png|Airbus A320|Airbus A220|Boeing 737|Airbus A330|1
+a330.png|Airbus A330|Airbus A340|Boeing 777|Airbus A320|1
+a340.png|Airbus A340|Airbus A330|Boeing 767|Airbus A350|1
+a350.png|Airbus A350|Boeing 787 Dreamliner|Airbus A330|Airbus A380|1
+a380.png|Airbus A380|Boeing 747|Airbus A350|Boeing 777|1
+b707.png|Boeing 707|Boeing 727|Boeing 737|Boeing 757|1
+b737.png|Boeing 737|Airbus A320|Boeing 757|Airbus A220|1
+b747.png|Boeing 747|Airbus A380|Boeing 777|Boeing 767|1
+b757.png|Boeing 757|Boeing 737|Boeing 767|Airbus A321|1
+b767.png|Boeing 767|Boeing 777|Boeing 757|Airbus A330|1
+b777.png|Boeing 777|Airbus A350|Boeing 787 Dreamliner|Airbus A330|1
+b787.png|Boeing 787 Dreamliner|Airbus A350|Boeing 777|Airbus A380|1

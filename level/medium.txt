@@ -1,0 +1,10 @@
+c17.png|C-17 Globemaster III|C-130 Hercules|C-5 Galaxy|A400M Atlas|1
+c130.png|C-130 Hercules|C-17 Globemaster III|KC-135 Stratotanker|C-5 Galaxy|1
+c5.png|C-5 Galaxy|C-17 Globemaster III|C-130 Hercules|A400M Atlas|1
+a400m.png|A400M Atlas|C-130 Hercules|C-17 Globemaster III|KC-135 Stratotanker|1
+kc135.png|KC-135 Stratotanker|E-3 Sentry|C-17 Globemaster III|C-130 Hercules|1
+e3.png|E-3 Sentry|KC-135 Stratotanker|B-52 Stratofortress|C-17 Globemaster III|1
+b1b.png|B-1B Lancer|B-2 Spirit|B-52 Stratofortress|B-21 Raider|1
+b2.png|B-2 Spirit|B-21 Raider|B-52 Stratofortress|B-1B Lancer|1
+b21.png|B-21 Raider|B-2 Spirit|B-52 Stratofortress|B-1B Lancer|1
+b52.png|B-52 Stratofortress|B-1B Lancer|B-2 Spirit|B-21 Raider|1
